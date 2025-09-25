@@ -10,7 +10,7 @@ return {
   -- 첫 사용 시 로드되도록 키 트리거만 등록 (스타트업 지연 없음)
   keys = {
     {
-      "<leader>r",
+      "<leader>rc",
       function()
         -- ===== 설정 =====
         local OUT_DIR = "out"   -- 숨김 폴더
