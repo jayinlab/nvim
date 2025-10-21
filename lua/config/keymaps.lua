@@ -44,3 +44,9 @@ map("n", "<C-S-T>", function()
   end
 end, vim.tbl_extend("force", base, { desc = "Reopen last closed buffer" }))
 
+-- Go to definition: Alt + Enter
+map("n", "<A-CR>", vim.lsp.buf.definition, { desc = "Go to Definition (Alt+Enter)" })
+-- Go back: Ctrl + J
+map("n", "<C-j>", "<C-o>", { desc = "Go back (Ctrl+J)" })
+-- Go forward: Ctrl + L
+map("n", "<C-l>", "<C-i>", { desc = "Go forward (Ctrl+L)" })
